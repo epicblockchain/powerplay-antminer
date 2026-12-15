@@ -15,10 +15,12 @@ UMC firmware for Antminer rigs
 | S19j XP    | - BHB56804<br> - BHB56807<br> - BHB56814                                                                            |
 | S19k Pro   | - BHB56901<br> - BHB56902<br> - BHB56903<br> - BHB56906<br> - BHB56907                                              |
 | S21        | - BHB68601<br> - BHB68603<br> - BHB68606                                                                            |
+| S21 Hydro  | - HHB68501<br> - HHB68502<br> - HHB68503<br> - HHB68504<br> - HHB68505<br> - HHB68601<br> - HHB68602                |
 | S21 Pro    | - A3HB70601<br> - A3HB70602<br> - A3HB70603                                                                         |
 | S21 Pro+   | - A3HB70605<br> - A3HB70606<br> - A3HB70607<br> - A3HB70608<br> - A3HB70609                                         |
 | S21 XP     | - A3HB70501<br> - A3HB70502<br> - A3HB70503<br> - A3HB70505<br> - A3HB70506                                         |
 | S21 XP Imm | - M1HB70602                                                                                                         |
 | S21+       | - A3HB40601<br> - A3HB70701<br> - A3HB70702<br> - A3HB70703                                                         |
+| S21+ Hydro | - H6HB70701<br> - H6HB70702<br> - H6HB70704                                                                         |
 | S21++      | - A3HB70705<br> - A3HB70707<br> - A3HB70708                                                                         |
 | T21        | - BHB68701<br> - BHB68703<br> - BHB68705                                                                            |
